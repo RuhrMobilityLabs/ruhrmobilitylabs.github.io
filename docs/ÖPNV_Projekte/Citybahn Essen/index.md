@@ -76,6 +76,7 @@ Gleichzeitig schafft sie eine neue direkte Ost-West-Verbindung: Vom Ostviertel �
 und das Westviertel bis nach ESSEN 51[^essen51] und weiter Richtung Bergeborbeck.
 Ein Schwerpunkt ist die Anbindung des neuen Stadtquartiers ESSEN 51 an die Innenstadt.
 Von dort soll der Hauptbahnhof künftig in rund 8,5 Minuten erreichbar sein[^citybahn_essen].
+Insgesamt entsteht eine rund 5,5 km lange Neubaustrecke mit einem Investitionsvolumen von rund 180 Millionen Euro[^citybahn_eroeffnung].
 
 Offizielle Webseite: [citybahn-essen.de](https://www.citybahn-essen.de/)
 
@@ -85,7 +86,7 @@ Offizielle Webseite: [citybahn-essen.de](https://www.citybahn-essen.de/)
 
 Das Projekt lässt sich in insgesamt drei Bauabschnitte unterteilen[^bauabschnitte_citybahn]:
 
-### 1. Bauabschnitt: Bahnhofstangente {{ badge("Im Bau", "#198754") }}
+### 1. Bauabschnitt: Bahnhofstangente {{ badge("In Betrieb", "#198754") }}
 
 Der erste Bauabschnitt führt vom Betriebshof Stadtmitte, über die Hollestraße, die neue oberirdische
 Haltestelle am Hauptbahnhof und die Hachestraße zur Kreuzung der Hans-Böckler-Straße.
@@ -96,6 +97,10 @@ Die folgenden Stationen entstehen:
 - Hollestraße (bestehend, wird umgebaut)
 - *Hauptbahnhof (oberirdisch)*
 - *Hindenburgstraße*
+
+Nach rund zweieinhalb Jahren Bauzeit wurde die Bahnhofstangente am 30.11.2026 in Betrieb genommen.
+Seitdem fährt die Linie 108 im 10-Minuten-Takt ab der neuen oberirdischen Haltestelle am Hauptbahnhof
+und bietet eine direkte oberirdische Verbindung zum UNESCO-Welterbe Zollverein[^citybahn_eroeffnung].
 
 ### 2. Bauabschnitt: Berthold-Beitz-Boulevard {{ badge("Im Bau", "#198754") }}
 
@@ -130,3 +135,4 @@ Die folgenden Stationen entstehen:
 [^bauabschnitte_citybahn]: https://www.citybahn-essen.de/planung-bau/bauabschnitte
 [^essen51]: https://www.essen.de/e_magazin/emagazin_1578193.de.html
 [^citybahn_essen]: https://www.essen.de/leben/mobilitaet/oepnv/citybahn.de.jsp
+[^citybahn_eroeffnung]: https://www.citybahn-essen.de/aktuell/news/die-citybahn-essen-ist-da-2
