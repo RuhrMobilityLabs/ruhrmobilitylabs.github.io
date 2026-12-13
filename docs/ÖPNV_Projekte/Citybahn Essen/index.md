@@ -128,6 +128,49 @@ Die folgenden Stationen entstehen:
 - *Zollstraße*
 - Bergmühle (bestehend, wird umgebaut)
 
+## Mögliche Verlängerungen in den Norden
+
+Die Citybahn soll künftig am Bahnhof Bergeborbeck enden. Es gibt jedoch Konzepte für
+eine Verlängerung in den Norden. Beschlossen oder gar gebaut wurde jedoch noch nichts.
+Der Verkehrsclub VCD fordert unter anderem, die Strecke nach Nordwesten zu verlängern:
+Zum Stadion an der Hafenstraße, zum Stadthafen und zur Freiheit Emscher[^vcd_citybahn_nov26].
+
+### Zum Stadion an der Hafenstraße
+
+Laut der Stadt Essen ist eine Verlängerung ab Bergeborbeck denkbar, die über die
+Hafenstraße am Stadion vorbeiführt[^essen_informaiert_august23].
+Für ein rund 600 Meter langes Stück der Hafenstraße gilt seit Oktober 2026 ein
+Bebauungsplan[^essen_bebauungsplan_3_25].
+Damit ist dort Platz für eine Straßenbahn mit eigenen Gleisen und Haltestellen sowie
+für breite Rad- und Gehwege gesichert[^essen_presse_12_08_2025].
+Der Plan sichert allerdings nur den Raum; eine Finanzierung oder ein Baubeschluss steht bisher nicht fest.
+
+### Ringschluss über Vogelheim nach Altenessen
+
+Eine weitere Idee führt die Bahn von Bergeborbeck über Vogelheim bis Altenessen weiter.
+So würde sich das Straßenbahnnetz zu einem Ring schließen[^freiheit_emscher_info_okt23].
+Die Strecke würde dazu der Vogelheimer Straße folgen[^essen_informaiert_august23].
+Die Stadt Essen nennt diese Verbindung lediglich "denkbar"; konkrete Planungen oder
+Untersuchungen wurden bisher nicht veröffentlicht.
+
+### Nach Bottrop (Umwelttrasse)
+
+Die Hafenstraße gehört zur geplanten "Umwelttrasse", einer umweltfreundlichen Verbindung
+zwischen den Innenstädten von Essen und Bottrop[^essen_presse_12_08_2025].
+Auf ihr soll ein schnelles, dicht getaktetes Nahverkehrsangebot fahren, möglichst auf
+Schienen, zum Beispiel eine Straßenbahn[^freiheit_emscher_info_okt23].
+Während die Planung von 2023 auf der Hafenstraße noch eine Führung auf der Fahrbahn ohne
+eigenen Bahnkörper vorsah[^freiheit_emscher_info_okt23], sieht der Bebauungsplan von 2026
+inzwischen eine eigene Trasse vor[^essen_presse_12_08_2025].
+Welches Verkehrsmittel das sein soll, klären Essen, Bottrop und die Verkehrsunternehmen
+Ruhrbahn und Vestische gemeinsam in einem Arbeitskreis[^bottrop_dez_2024].
+Ein Gutachten der Stadt Bottrop von 2019/20 untersuchte Straßenbahnstrecken nach Essen,
+Gelsenkirchen und Oberhausen. Für die Strecke mit dem größten Potenzial, Bottrop–Oberhausen,
+fiel die Nutzen-Kosten-Rechnung wegen hoher Infrastrukturkosten deutlich negativ aus.
+Das neue Gebiet Freiheit Emscher war in dem Gutachten noch nicht berücksichtigt; eine Bahn
+zwischen Essen und Bottrop soll erneut geprüft werden, sobald der Planungsfortschritt es
+erlaubt. Bottrop nennt zudem Finanznot und Personalmangel als Hemmnisse beim Ausbau[^fes_bottrop_visionen_benoetigt].
+
 ## Referenzen
 
 - [Offizielle Webseite der Citybahn (citybahn-essen.de)](https://www.citybahn-essen.de/)
@@ -136,3 +179,10 @@ Die folgenden Stationen entstehen:
 [^essen51]: https://www.essen.de/e_magazin/emagazin_1578193.de.html
 [^citybahn_essen]: https://www.essen.de/leben/mobilitaet/oepnv/citybahn.de.jsp
 [^citybahn_eroeffnung]: https://www.citybahn-essen.de/aktuell/news/die-citybahn-essen-ist-da-2
+[^vcd_citybahn_nov26]: https://nrw.vcd.org/der-vcd-in-nrw/essen/neue-strecke-neue-chancen-vcd-kreisverband-essen-begruesst-den-start-der-citybahn-fordert-aber-zuegige-teilinbetriebnahmen-auf-der-steeler-strasse
+[^essen_informaiert_august23]: https://media.essen.de/media/wwwessende/aemter/0115_1/amtsblatt_1/Ausgabe_Juli_August.pdf
+[^essen_bebauungsplan_3_25]: https://www.essen.de/leben/planen_bauen_und_wohnen/essen_plant_und_baut_/stadtplanung/aktuelle_bauleitplanungen/hafenstrasse_sued___umwelttrasse_nr__3_25.de.html
+[^essen_presse_12_08_2025]: https://www.essen.de/meldungen/pressemeldung_1573770.de.html
+[^freiheit_emscher_info_okt23]: https://freiheit-emscher.de/wp-content/uploads/2024/03/freiheit-emscher-entwicklungsgesellschaft-mbh-2023-09-22-info-broschuere_screen.pdf
+[^bottrop_dez_2024]: https://ratsinfo-bottrop.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZe_5_LbhM_EuC4Hq-rBSpXjjKthtrYtkWrE8GDWXgBDZ/2024_12_Projektstatusbericht_Freiheit_Emscher.pdf
+[^fes_bottrop_visionen_benoetigt]: https://www.fes.de/voran/bottrop-visionen-benoetigt
