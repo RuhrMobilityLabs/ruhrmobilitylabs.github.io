@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Anschluss – Prototyp einer Mobilitäts-App (Mockdaten)</title>
+<!-- Prototyp zum Blogartikel „Vereinheitlichte Mobilität“. Alle Anbieter,
+     Preise, Fahrpläne und Nutzerdaten sind erfunden. Die Seite lädt nichts
+     von externen Diensten und speichert nichts. -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="device">
+  <div class="app" id="app">
+    <header class="statusbar">
+      <span class="brand"><span class="brand-dot" aria-hidden="true">A</span>Anschluss</span>
+      <span class="demo-pill" title="Alle Anbieter, Preise und Fahrpläne sind erfunden">Prototyp · Mockdaten</span>
+      <span id="clock" aria-label="Uhrzeit"></span>
+    </header>
+
+    <main id="view" tabindex="-1"></main>
+
+    <nav class="tabbar" aria-label="Hauptnavigation">
+      <button class="tab" data-action="tab" data-tab="plan">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 16V10a4 4 0 0 1 4-4h6M18 8v6a4 4 0 0 1-4 4H8"/></svg>
+        Planen
+      </button>
+      <button class="tab" data-action="tab" data-tab="map">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>
+        Karte
+      </button>
+      <button class="tab tab-ai" data-action="chat-open" aria-label="KI-Reiseassistent öffnen">
+        <span class="ai-orb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3l1.9 4.9L18 10l-5.1 2.1L11 17l-1.9-4.9L4 10l5.1-2.1z"/><path d="M18.5 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>
+        Assistent
+      </button>
+      <button class="tab" data-action="tab" data-tab="tickets">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 8v1.5M14 11.3v1.4M14 14.5V16"/></svg>
+        Tickets
+      </button>
+      <button class="tab" data-action="tab" data-tab="profile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        Profil
+      </button>
+    </nav>
+
+    <section id="chat" class="chat" hidden aria-label="KI-Reiseassistent"></section>
+    <div id="sheet-root"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/router.js"></script>
+<script src="js/app.js"></script>
+<script src="js/map.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>

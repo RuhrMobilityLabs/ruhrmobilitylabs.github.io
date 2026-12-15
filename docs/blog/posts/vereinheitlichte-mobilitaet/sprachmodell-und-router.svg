@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">Arbeitsteilung zwischen Sprachmodell und Router</title>
+  <desc id="d">Die Anfrage im Chat geht an ein Sprachmodell, das sie in Parameter übersetzt. Ein Router wie MOTIS berechnet mit Fahrplänen, Echtzeitdaten und Sharing-Daten die Verbindungen. Das Sprachmodell erklärt das Ergebnis und verlinkt die Quelle.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#546e7a"/>
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="799" height="329" rx="12" fill="#fafafa" stroke="#e0e0e0"/>
+
+  <!-- Boxen -->
+  <g text-anchor="middle">
+    <rect x="20" y="30" width="140" height="72" rx="10" fill="#eceff1" stroke="#607d8b" stroke-width="1.5"/>
+    <text x="90" y="62" font-size="14" font-weight="700" fill="#263238">Anfrage</text>
+    <text x="90" y="82" font-size="12" fill="#455a64">im Chat</text>
+
+    <rect x="210" y="30" width="160" height="72" rx="10" fill="#ede7f6" stroke="#5e35b1" stroke-width="1.5"/>
+    <text x="290" y="62" font-size="14" font-weight="700" fill="#311b92">Sprachmodell</text>
+    <text x="290" y="82" font-size="12" fill="#4527a0">übersetzt in Parameter</text>
+
+    <rect x="420" y="30" width="160" height="72" rx="10" fill="#e0f2f1" stroke="#00796b" stroke-width="2"/>
+    <text x="500" y="62" font-size="14" font-weight="700" fill="#004d40">Router (MOTIS)</text>
+    <text x="500" y="82" font-size="12" fill="#00695c">rechnet Verbindungen</text>
+
+    <rect x="630" y="30" width="150" height="72" rx="10" fill="#ede7f6" stroke="#5e35b1" stroke-width="1.5"/>
+    <text x="705" y="62" font-size="14" font-weight="700" fill="#311b92">Sprachmodell</text>
+    <text x="705" y="82" font-size="12" fill="#4527a0">erklärt das Ergebnis</text>
+  </g>
+
+  <!-- Pfeile -->
+  <g stroke="#546e7a" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="162" y1="66" x2="206" y2="66"/>
+    <line x1="372" y1="66" x2="416" y2="66"/>
+    <line x1="582" y1="66" x2="626" y2="66"/>
+    <line x1="500" y1="210" x2="500" y2="106"/>
+  </g>
+
+  <!-- Beispiele unter den Boxen -->
+  <g font-size="12" fill="#546e7a" text-anchor="middle">
+    <text x="90" y="128" font-style="italic">„Samstagvormittag</text>
+    <text x="90" y="145" font-style="italic">nach Lyon, mit</text>
+    <text x="90" y="162" font-style="italic">Kinderwagen, höchstens</text>
+    <text x="90" y="179" font-style="italic">zweimal umsteigen“</text>
+
+    <text x="290" y="128">Start: Bochum</text>
+    <text x="290" y="145">Ziel: Lyon</text>
+    <text x="290" y="162">Abfahrt: Sa, 8–12 Uhr</text>
+    <text x="290" y="179">Umstiege: ≤ 2</text>
+    <text x="290" y="196">stufenfrei: ja</text>
+
+    <text x="705" y="128">Verbindungen, Preise</text>
+    <text x="705" y="145">und Störungen nur aus</text>
+    <text x="705" y="162">Router und Buchung,</text>
+    <text x="705" y="179">jeweils mit Link</text>
+  </g>
+
+  <!-- Datenquellen -->
+  <g stroke="#90a4ae" stroke-width="1.5" fill="none">
+    <polyline points="355,228 355,210 645,210 645,228"/>
+    <line x1="500" y1="210" x2="500" y2="228"/>
+  </g>
+  <g text-anchor="middle" font-size="12">
+    <rect x="290" y="228" width="130" height="56" rx="8" fill="#fff" stroke="#90a4ae" stroke-width="1.2"/>
+    <text x="355" y="252" font-weight="600" fill="#37474f">Fahrpläne</text>
+    <text x="355" y="270" fill="#607d8b">GTFS</text>
+
+    <rect x="435" y="228" width="130" height="56" rx="8" fill="#fff" stroke="#90a4ae" stroke-width="1.2"/>
+    <text x="500" y="252" font-weight="600" fill="#37474f">Echtzeit</text>
+    <text x="500" y="270" fill="#607d8b">GTFS Realtime</text>
+
+    <rect x="580" y="228" width="130" height="56" rx="8" fill="#fff" stroke="#90a4ae" stroke-width="1.2"/>
+    <text x="645" y="252" font-weight="600" fill="#37474f">Sharing</text>
+    <text x="645" y="270" fill="#607d8b">GBFS</text>
+  </g>
+  <text x="500" y="308" text-anchor="middle" font-size="12" fill="#78909c">aktuelle Daten vom selben Tag</text>
+</svg>

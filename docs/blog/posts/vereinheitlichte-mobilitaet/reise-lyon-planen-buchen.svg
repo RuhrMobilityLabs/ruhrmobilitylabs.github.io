@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">Reise von Bochum an den Stadtrand von Lyon: was sich planen und buchen lässt</title>
+  <desc id="d">Drei Abschnitte: Bahn, Straßenbahn, Leihrad. Verbindung finden geht für alle drei mit offenen Daten. Gemeinsam buchen geht heute bei der Bahn nur bei kooperierenden Bahnen, Straßenbahn und Leihrad nur separat. Nach dem EU-Vorschlag gäbe es für die Bahn ein Ticket mit Anschlussschutz, Straßenbahn und Leihrad bleiben ausgenommen.</desc>
+
+  <rect x="0.5" y="0.5" width="799" height="459" rx="12" fill="#fafafa" stroke="#e0e0e0"/>
+
+  <!-- Reiseverlauf -->
+  <g fill="#37474f" font-size="13">
+    <text x="322" y="38" text-anchor="middle" font-weight="600">Bahn (Fernverkehr)</text>
+    <text x="507" y="38" text-anchor="middle" font-weight="600">Straßenbahn</text>
+    <text x="692" y="38" text-anchor="middle" font-weight="600">Leihrad</text>
+  </g>
+  <line x1="230" y1="55" x2="415" y2="55" stroke="#455a64" stroke-width="6" stroke-linecap="round"/>
+  <line x1="415" y1="55" x2="600" y2="55" stroke="#455a64" stroke-width="4"/>
+  <line x1="600" y1="55" x2="785" y2="55" stroke="#455a64" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#455a64" stroke-width="3">
+    <circle cx="230" cy="55" r="7"/>
+    <circle cx="415" cy="55" r="7"/>
+    <circle cx="600" cy="55" r="7"/>
+    <circle cx="783" cy="55" r="7"/>
+  </g>
+  <g fill="#546e7a" font-size="12">
+    <text x="224" y="82">Bochum Hbf</text>
+    <text x="415" y="82" text-anchor="middle">Lyon Part-Dieu</text>
+    <text x="600" y="82" text-anchor="middle">Haltestelle</text>
+    <text x="789" y="82" text-anchor="end">Haustür</text>
+  </g>
+
+  <!-- Zeilenbeschriftungen -->
+  <g fill="#263238">
+    <text x="24" y="146" font-size="14" font-weight="700">Verbindung finden</text>
+    <text x="24" y="166" font-size="12" fill="#607d8b">offene Daten, z. B. Transitous</text>
+    <text x="24" y="226" font-size="14" font-weight="700">Gemeinsam buchen</text>
+    <text x="24" y="246" font-size="12" fill="#607d8b">heute</text>
+    <text x="24" y="306" font-size="14" font-weight="700">Gemeinsam buchen</text>
+    <text x="24" y="326" font-size="12" fill="#607d8b">nach EU-Vorschlag, ab ca. 2028</text>
+  </g>
+
+  <!-- Zeile 1: Auskunft -->
+  <g font-size="13" text-anchor="middle">
+    <rect x="235" y="120" width="175" height="64" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="322" y="147" fill="#1b5e20" font-weight="600">Fahrplan + Echtzeit</text>
+    <text x="322" y="166" fill="#1b5e20" font-size="12">GTFS, GTFS Realtime</text>
+
+    <rect x="420" y="120" width="175" height="64" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="507" y="147" fill="#1b5e20" font-weight="600">Fahrplan + Echtzeit</text>
+    <text x="507" y="166" fill="#1b5e20" font-size="12">GTFS, GTFS Realtime</text>
+
+    <rect x="605" y="120" width="175" height="64" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="692" y="147" fill="#1b5e20" font-weight="600">Freie Räder live</text>
+    <text x="692" y="166" fill="#1b5e20" font-size="12">GBFS</text>
+  </g>
+
+  <!-- Zeile 2: Buchen heute -->
+  <g font-size="13" text-anchor="middle">
+    <rect x="235" y="200" width="175" height="64" rx="8" fill="#fff8e1" stroke="#f9a825" stroke-width="1.5"/>
+    <text x="322" y="227" fill="#6d4c00" font-weight="600">Ein Ticket nur bei</text>
+    <text x="322" y="246" fill="#6d4c00" font-size="12">kooperierenden Bahnen</text>
+
+    <rect x="420" y="200" width="175" height="64" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.5"/>
+    <text x="507" y="227" fill="#b71c1c" font-weight="600">Separat</text>
+    <text x="507" y="246" fill="#b71c1c" font-size="12">eigene App, eigenes Ticket</text>
+
+    <rect x="605" y="200" width="175" height="64" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.5"/>
+    <text x="692" y="227" fill="#b71c1c" font-weight="600">Separat</text>
+    <text x="692" y="246" fill="#b71c1c" font-size="12">eigene App, eigenes Konto</text>
+  </g>
+
+  <!-- Zeile 3: EU-Vorschlag -->
+  <g font-size="13" text-anchor="middle">
+    <rect x="235" y="280" width="175" height="64" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="322" y="307" fill="#1b5e20" font-weight="600">Ein Ticket</text>
+    <text x="322" y="326" fill="#1b5e20" font-size="12">mit Anschlussschutz</text>
+
+    <rect x="420" y="280" width="175" height="64" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.5"/>
+    <text x="507" y="307" fill="#b71c1c" font-weight="600">Ausgenommen</text>
+    <text x="507" y="326" fill="#b71c1c" font-size="12">Stadtverkehr</text>
+
+    <rect x="605" y="280" width="175" height="64" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.5"/>
+    <text x="692" y="307" fill="#b71c1c" font-weight="600">Nicht erfasst</text>
+    <text x="692" y="326" fill="#b71c1c" font-size="12">Sharing</text>
+  </g>
+
+  <!-- Zeile 4: Vorschlag -->
+  <g fill="#263238">
+    <text x="24" y="386" font-size="14" font-weight="700">Gemeinsam buchen</text>
+    <text x="24" y="406" font-size="12" fill="#607d8b">Vorschlag: offene Schnittstellen</text>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <rect x="235" y="360" width="545" height="64" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="507" y="387" fill="#0d47a1" font-weight="600">Ein Ticket für die ganze Reise</text>
+    <text x="507" y="406" fill="#0d47a1" font-size="12">Länder, Verbünde und Städte verlangen offene Buchungsschnittstellen</text>
+  </g>
+</svg>
